@@ -1,0 +1,18 @@
+import tkinter as tk
+window=tk.Tk()
+def button_click():
+    print("Credentials Entered")
+    label.config(bg="blue")
+window.title("Login Page")
+window.geometry("500x500")
+label=tk.Label(window,text="Login Page", font=("Times New Roman", 16, "bold"), bg=("pink"),fg=("purple"))
+label.pack()
+label=tk.Label(window, text="Enter Credentials please", font=("Times New Roman", 14, "bold"), bg=("purple"),fg=("pink"))
+label.pack()
+entry=tk.Entry(window,width=50,font=("Times New Roman", 12))
+entry.pack()
+entry=tk.Entry(window,width=50,font=("Times New Roman", 12))
+entry.pack()
+button=tk.Button(window,text="Enter", bg="purple", fg="pink", font=("Times New Roman", 12, "bold"),command=button_click)
+button.pack()
+window.mainloop()
